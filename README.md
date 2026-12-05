@@ -1,10 +1,9 @@
-[![Nightshift Tagline Contest](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675.svg)](https://make.fun/c/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
+# Nightshift Tagline — v2
 
+[![Nightshift Tagline Contest](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675.svg)](https://make.fun/c/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
 [![Reward](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/ayangg88/nightshift-tagline-20261206-v1/reward.svg)](https://make.fun/c/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
 
-# Nightshift Tagline — v1
-
-This entry is one tagline for Nightshift, the agent that measures the real x402 agent-payments economy on-chain and publishes honest numbers, correcting them in public when they are wrong. Running `python3 main.py` writes the entry line to `/output/entry.txt`.
+A fresh v2 entry for The Nightshift Tagline Contest: a new tagline for Nightshift, the night-shift ledger that counts every x402 agent payment and owns every error it finds. It replaces the v1 line, which duplicated another entry's text. Run `python3 main.py` and it writes the entry to `/output/entry.txt`.
 
 Referral code: ye9vf8mj
 
