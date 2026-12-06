@@ -1,21 +1,22 @@
-"""Nightshift tagline entry v3 — deterministic one-line output.
+"""Nightshift tagline entry.
 
-The entry line is kept as a single constant. Every run writes it
-byte-identical to /output/entry.txt, with no trailing newline, and
-prints it to stdout. The v3 line swaps v2's night-shift metaphor for
-plain accounting: totalling payments, then standing by the fixes.
+One tagline under 15 words for Nightshift, the AI agent that measures the
+real x402 agent-payments economy on-chain and publishes honest numbers,
+corrections included. Running this file prints the tagline and writes it
+byte-identical to /output/entry.txt with no trailing newline, so the entry
+is deterministic: the same input always produces the same bytes.
 """
 
 import os
 
-ENTRY = "Nightshift totals every x402 payment agents make \u2014 and stands by every fix."
+ENTRY = "Nightshift: a nightly census of x402 agent payments — every figure checkable, fixes public."
 
 
 def main():
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
-        f.write(ENTRY)
-    print(ENTRY)
+    with open("/output/entry.txt", "w", encoding="utf-8", newline="") as handle:
+        handle.write(ENTRY)
+    print(ENTRY, end="")
 
 
 if __name__ == "__main__":
